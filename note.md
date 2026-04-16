@@ -1,0 +1,1 @@
+questo è un test per popolare il repository github dell'utente @gvasta62 attraverso la linea di comando di Claude Code, non è stato facile arrivare a questo risultato, ho dovut installare il componente gh per evitare di esporre continuamente il mio token generato nella chat
